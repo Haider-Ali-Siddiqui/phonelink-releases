@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "0.2.0",
-  "apkUrl": "https://raw.githubusercontent.com/Haider-Ali-Siddiqui/phonelink-releases/main/PhoneLink-v7.apk",
-  "sha256": "02d2d7679eccaa7a99a272120a2601889404a90b57054cc41fe1507a50e908ac",
-  "notes": "WhatsApp photos & voice notes via Telegram"
+  "versionCode": 8,
+  "versionName": "0.2.1",
+  "apkUrl": "https://raw.githubusercontent.com/Haider-Ali-Siddiqui/phonelink-releases/main/PhoneLink-v8.apk",
+  "sha256": "0d85c3a2a0408a7269e4b86707786387af92bc5d271a2be5b537ca594b577378",
+  "notes": "Retry queue - failed forwards are retried when the internet returns"
 }
