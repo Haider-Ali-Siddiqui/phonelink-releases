@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "0.1.5",
-  "apkUrl": "https://raw.githubusercontent.com/Haider-Ali-Siddiqui/phonelink-releases/main/PhoneLink-v6.apk",
-  "sha256": "ddcd288196be3ff862a5f95545d8fc2212575dc526b300c13094becbf9c1fcee",
-  "notes": "All app text is now in English"
+  "versionCode": 7,
+  "versionName": "0.2.0",
+  "apkUrl": "https://raw.githubusercontent.com/Haider-Ali-Siddiqui/phonelink-releases/main/PhoneLink-v7.apk",
+  "sha256": "29a84792ee24c7142e5873d391e9b8c6c57fc10e859113f7717f2f6ebdd14249",
+  "notes": "WhatsApp photos & voice notes via Telegram"
 }
