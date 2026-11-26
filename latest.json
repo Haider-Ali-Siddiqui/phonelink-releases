@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "0.1.4",
-  "apkUrl": "https://raw.githubusercontent.com/Haider-Ali-Siddiqui/phonelink-releases/main/PhoneLink-v5.apk",
-  "sha256": "5de46ba1ae881c0f8be851644d64771525fec81cd7d06a72b86ec63d2ede88d0",
-  "notes": "First-launch Setup wizard \u2014 app khud permissions mangta hai"
+  "versionCode": 6,
+  "versionName": "0.1.5",
+  "apkUrl": "https://raw.githubusercontent.com/Haider-Ali-Siddiqui/phonelink-releases/main/PhoneLink-v6.apk",
+  "sha256": "ddcd288196be3ff862a5f95545d8fc2212575dc526b300c13094becbf9c1fcee",
+  "notes": "All app text is now in English"
 }
