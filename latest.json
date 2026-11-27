@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "0.2.2",
-  "apkUrl": "https://raw.githubusercontent.com/Haider-Ali-Siddiqui/phonelink-releases/main/PhoneLink-v9.apk",
-  "sha256": "77702ee57969fd3f69a136606f7ce56fa76ed7042eec87d67ba3111b1a8eba5a",
-  "notes": "Foreground service wired up: starts when listener connects, on boot and on app open (only after notification access); Android 14 foreground-service permission fix."
+  "versionCode": 10,
+  "versionName": "0.2.3",
+  "apkUrl": "https://raw.githubusercontent.com/Haider-Ali-Siddiqui/phonelink-releases/main/PhoneLink-v10.apk",
+  "sha256": "796ab125ca9dfe5444751df4780ddec3f2306c78e294ead60df78d4b042a3690",
+  "notes": "Auto-relaunch watcher: restarts keep-alive when any app opens (Infinix XOS); version shown on main screen"
 }
