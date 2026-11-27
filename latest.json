@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "0.2.1",
-  "apkUrl": "https://raw.githubusercontent.com/Haider-Ali-Siddiqui/phonelink-releases/main/PhoneLink-v8.apk",
-  "sha256": "0d85c3a2a0408a7269e4b86707786387af92bc5d271a2be5b537ca594b577378",
-  "notes": "Retry queue - failed forwards are retried when the internet returns"
+  "versionCode": 9,
+  "versionName": "0.2.2",
+  "apkUrl": "https://raw.githubusercontent.com/Haider-Ali-Siddiqui/phonelink-releases/main/PhoneLink-v9.apk",
+  "sha256": "77702ee57969fd3f69a136606f7ce56fa76ed7042eec87d67ba3111b1a8eba5a",
+  "notes": "Foreground service wired up: starts when listener connects, on boot and on app open (only after notification access); Android 14 foreground-service permission fix."
 }
