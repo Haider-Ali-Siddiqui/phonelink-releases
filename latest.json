@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "0.2.3",
-  "apkUrl": "https://raw.githubusercontent.com/Haider-Ali-Siddiqui/phonelink-releases/main/PhoneLink-v10.apk",
-  "sha256": "796ab125ca9dfe5444751df4780ddec3f2306c78e294ead60df78d4b042a3690",
-  "notes": "Auto-relaunch watcher: restarts keep-alive when any app opens (Infinix XOS); version shown on main screen"
+  "versionCode": 11,
+  "versionName": "0.2.4",
+  "apkUrl": "https://raw.githubusercontent.com/Haider-Ali-Siddiqui/phonelink-releases/main/PhoneLink-v11.apk",
+  "sha256": "af75d413063834b95899450557c3f8aa49f2b8afb7e2075b68ee298a590abc4f",
+  "notes": "UI cleanup: sections + scroll, no function changes"
 }
